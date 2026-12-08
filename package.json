@@ -1,0 +1,26 @@
+{
+  "name": "ai-work-review",
+  "version": "1.0.0",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "bin": {
+    "ai-work-review": "./review.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "review": "node review.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ignore": "7.0.17",
+    "parse5": "8.1.1",
+    "postcss": "8.5.34",
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7"
+  }
+}

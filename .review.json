@@ -1,0 +1,4 @@
+{
+  "goal": "Classify and score web-project source, report line-specific findings, and rescan after safe unused-code cleanup.",
+  "requiredFiles": ["review.mjs", "code.mjs", "presentation.mjs", "web-quality.mjs", "README.md", "REVIEW-REFERENCE.md", "WEBSITE-QUALITY.md", "AGENTS.md", "test/review.test.mjs"]
+}
